@@ -1,0 +1,6 @@
+{
+  "name": "KNACA Employee Payslip Portal",
+  "description": "Multi-company payslip distribution portal for bulk ZIP PDF uploads, employee matching, private storage, and secure individual downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
